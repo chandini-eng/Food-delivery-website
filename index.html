@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Delivery Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- Home section -->
+    <section id="home">
+        <nav>
+            <div class="navBar">
+                <div class="foodio">
+                    <h1>Food<b>io</b></h1>
+                </div>
+                <ul class="navlinks">
+                    <i class="fa-solid fa-square-xmark" id="menu-close-button"></i>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#aboutus">About</a></li>
+                    <li><a href="#service">Service</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <div class="sign" id="sign">
+                        <a href="#"> SignIn
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                        </a>
+                    </div>
+                </ul>
+                <div class="carticon">
+                    <a href="#"><i class="fa-solid fa-cart-flatbed-suitcase"></i></a>
+                    <span class="count">0</span>
+                </div>
+                <i class="fa-solid fa-bars" id="menu-open-button"></i>
+            </div>
+        </nav>
+    </section>
+    <section>
+        <div class="login" id="login">
+            <button class="cross" id="cross"><i class="fa-solid fa-xmark"></i></button>
+            <h2>Login</h2>
+            <form action="">
+               <div class="email">
+                 <input type="email" placeholder="Email"><i class="fa-solid fa-envelope"></i>
+               </div>
+                <div class="email">
+                    <input type="password" placeholder="Password"><i class="fa-solid fa-lock"></i>
+                </div>
+                <div class="check">
+                    <div><input type="checkbox"><span>Remember me</span></div>
+                    <div><a href="#">Forgot Password?</a></div>
+                </div>
+                <button class="btn5">Login</button>
+                <div class="register">
+                    <p>Don't have an account? <a href="#">Register</a></p>
+                </div>
+            </form>
+        </div>
+    </section>
+    <section class="grid">
+        <div class="content">
+            <div class="left-content">
+                <div class="info">
+                    <h2>Order Your Best Food anytime</h2>
+                    <p>Hey, Our delicious food is waiting for you,
+                        We are always near to you with fresh item of food
+                    </p>
+                </div>
+                <a href="#contact" class="button">Contact</a>
+            </div>
+            <div class="right-content">
+                <img src="img\chi.jpg" alt="">
+            </div>
+        </div>
+    </section>
+    <!-- Menu section -->
+    <section id="menu" class="active">
+        <div class="category">
+            <div class="list-item">
+                <h3>Popular Dishes</h3>
+                <div class="cardlist">
+                    <!-- <div class="card">
+                        <img src="img\burger.jpeg" alt="">
+                        <div class="food-title">
+                            <h1>Burger</h1>
+                        </div>
+                        <div class="desc">
+                            <p>veggie-served inside a sliced bun.</p>
+                        </div>
+                        <div class="price">
+                            <span>Rs.80</span><button class="btn">Add +</button>
+                        </div>
+                    </div> 
+                    <div class="card">
+                        <img src="img\chicken.jpeg" alt="">
+                        <div class="food-title">
+                            <h1>Spicy Chicken</h1>
+                        </div>
+                        <div class="desc">
+                            <p> Boneless chicken is marinated ginger & garlic.</p>
+                        </div>
+                        <div class="price">
+                            <span>Rs.150</span><button class="btn">Add +</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img\frech.jpeg" alt="">
+                        <div class="food-title">
+                            <h1>French Fries</h1>
+                        </div>
+                        <div class="desc">
+                            <p>Don't miss a day with some fries in your mouth!</p>
+                        </div>
+                        <div class="price">
+                            <span>Rs.100</span><button class="btn">Add +</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img\fried.jpeg" alt="">
+                        <div class="food-title">
+                            <h1>Fried Rice</h1>
+                        </div>
+                        <div class="desc">
+                            <p>This fried rice recipe is made with egg, veggies.</p>
+                        </div>
+                        <div class="price">
+                            <span>Rs.100</span><button class="btn">Add +</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img\curry.jpg" alt="">
+                        <div class="food-title">
+                            <h1>Curry</h1>
+                        </div>
+                        <div class="desc">
+                            <p>Flavorful, Curry is a dish with a spicy sauce or dry flavouring.</p>
+                        </div>
+                        <div class="price">
+                            <span>Rs.50</span><button class="btn">Add +</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img\dosa.jpg" alt="">
+                        <div class="food-title">
+                            <h1>Masala Dosa</h1>
+                        </div>
+                        <div class="desc">
+                            <p>Savoury dosa crepe stuffed with a spiced potato curry.</p>
+                        </div>
+                        <div class="price">
+                            <span>Rs.70</span><button class="btn">Add +</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img\roti.jpg" alt="">
+                        <div class="food-title">
+                            <h1>Roti</h1>
+                        </div>
+                        <div class="desc">
+                            <p>Roti is a round flatbread originating from the Indian subcontinent.</p>
+                        </div>
+                        <div class="price">
+                            <span>Rs.40</span><button class="btn">Add +</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img\hyderbadibiryani.jpg" alt="">
+                        <div class="food-title">
+                            <h1>Hyderbadibiryani</h1>
+                        </div>
+                        <div class="desc">
+                            <p>Aromatic rice dish made with basmati rice, meat and a blend of spices.</p>
+                        </div>
+                        <div class="price">
+                            <span>Rs.80</span><button class="btn">Add +</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img\idli.jpg" alt="">
+                        <div class="food-title">
+                            <h1>Idli</h1>
+                        </div>
+                        <div class="desc">
+                            <p>Sri Lankan rice cake popular as a breakfast food.</p>
+                        </div>
+                        <div class="price">
+                            <span>Rs.50</span><button class="btn">Add +</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img\paneerbuttermasala.jpg" alt="">
+                        <div class="food-title">
+                            <h1>Butter masala</h1>
+                        </div>
+                        <div class="desc">
+                            <p>It is a non-aged, non-melting soft cheese made by curdling milk.</p>
+                        </div>
+                        <div class="price">
+                            <span>Rs.150</span><button class="btn">Add +</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img\paneertikka.jpg" alt="">
+                        <div class="food-title">
+                            <h1>Paneer tikka</h1>
+                        </div>
+                        <div class="desc">
+                            <p>dish made from chunks of paneer masala grilled in a tandoor.</p>
+                        </div>
+                        <div class="price">
+                            <span>Rs.180</span><button class="btn">Add +</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img\pizza.jpeg" alt="">
+                        <div class="food-title">
+                            <h1>Corn Pizza</h1>
+                        </div>
+                        <div class="desc">
+                            <p> wheat-based dough topped with tomato, cheese, ingredients.</p>
+                        </div>
+                        <div class="price">
+                            <span>Rs.130</span><button class="btn">Add +</button>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- about section -->
+    <section id="aboutus">
+        <div class="circle">
+            <img src="img\star.jpg" alt="">
+        </div>
+        <h2>About us</h2>
+        <div class="about">
+            <div class="imgleft">
+                <img src="img\chef.jpeg" alt="">
+            </div>
+            <div class="contentright">
+                <p>We started in 2011 as a food truck! We were the first burger truck in the city and we moved on to
+                    starting
+                    our first restaurent in 2012.
+                </p><br>
+                <p>That restaurent is a DRIVE THRU!</p><br>
+                <p>Our food is fresh and made in house. Fries are hand cut daily and our beef is ground with our chosen
+                    blend of cuts. Our lamb, turkey and black bean burgers are blended and made in house as well.
+                </p><br>
+                <p>We cook each individual order fresh to order. If ordering a take out it just takes a few more
+                    minutes to finish up your orde when you arrive as we don't use microwaves or have any sort of
+                    heaters for food to sit.</p><br>
+                <p>None of our food contains strange ingredients, preservatives or GMOs!</p><br>
+                <p>We strive to provide the best food and experience.</p><br>
+                <p>We would to provide the best food and experience.</p>
+            </div>
+        </div>
+    </section>
+    <!-- service section -->
+    <section id="service">
+        <h2>Our Services</h2>
+        <p>Our doors are open! Stop by for an unforgettable dine-in experience
+            featuring fresh, locally sourced ingredients, attentive service, and a warm atmosphere.</p>
+        <div class="types">
+            <div class="type">
+                <i class="fa-solid fa-bowl-rice"></i>
+                <h4>Dine-In service</h4>
+                <p>Walk-ins are welcome, but reservations are encouraged.</p>
+            </div>
+            <div class="type">
+                <i class="fa-solid fa-boxes-packing"></i>
+                <h4>Takeaway & Delivery</h4>
+                <p>Fresh food, delivered fast. Order our complete menu online for pickup or
+                    delivery and enjoy a delicious meal wherever you are.</p>
+            </div>
+            <div class="type">
+                <i class="fa-solid fa-calendar-day"></i>
+                <h4>Event & Catering</h4>
+                <p>Exceptional catering for every occasion. provides custom menus and
+                    seamless, professional service to make your celebration memorable.</p>
+            </div>
+        </div>
+    </section>
+    <!-- conatct section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <div class="details">
+            <div class="lcontent">
+                <div class="cdetails">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h6>Bangalore, 560040 Karnataka</h6>
+                </div>
+                <div class="cdetails">
+                    <i class="fa-regular fa-envelope"></i>
+                    <h6>contact@example.com</h6>
+                </div>
+                <div class="cdetails">
+                    <i class="fa-solid fa-phone"></i>
+                    <h6>+91 1234567890</h6>
+                </div>
+                <div class="follow">
+                    <h4>Follow Us</h4>
+                    <a href=""><i class="fa-brands fa-square-facebook"></i></a>
+                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-square-twitter"></i></a>
+                    <a href=""><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="rcontent">
+                <form action="">
+                    <div class="caption">
+                        <caption>Get in touch</caption>
+                    </div>
+                    <input type="text" class="text" name="name" placeholder="Name">
+                    <input type="email"  class="text" name="email" placeholder="Email">
+                    <input type="text" class="text" name="subject" placeholder="Subject">
+                    <textarea placeholder="Message" cols="30" rows="5"></textarea>
+                    <button class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright © 2026 All Rights Reserved</p>
+            <a href="#home" class="active"><i class="fa-regular fa-house"></i></a>
+        </div>
+    </section>
+
+    <section class="cart">
+        <h2>Your Cart</h2>
+        <div class="cartitem">
+            <!-- <div class="item">
+                <div class="image">
+                    <img src="img\burger.jpeg" alt="">
+                </div>
+                <div class="food-title">
+                    <h5>Burger</h5>
+                </div>
+                <div class="price">Rs.80</div>
+                <div class="orderdetails">
+                    <div class="removebtn"><i class="fa-solid fa-square-minus"></i></div>
+                    <div class="quantity">1</div>
+                    <div class="addbtn"><i class="fa-solid fa-square-plus"></i></div>
+                </div>
+            </div> -->
+        </div>
+        <div class="pricedetails">
+            <div class="totalprice">
+                <h4>Total: <span class="tprice">Rs. 0.00</span></h4>
+            </div>
+            <div class="btns">
+                <button id="close">Close</button>
+                <button id="Check out">Check out</button>
+            </div>
+        </div>
+    </section>
+
+
+    <script src="script.js">
+    </script>
+    <script src="script1.js"></script>
+</body>
+
+</html>

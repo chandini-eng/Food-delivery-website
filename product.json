@@ -1,0 +1,87 @@
+[
+    {
+        "id" : 1,
+        "name" : "Burger",
+        "price" : "Rs.80",
+        "img" : "img/burger.jpeg",
+        "desc" : "veggie-served inside a sliced bun."
+    },
+    {
+        "id" : 2,
+        "name" : "Spicy Chicken",
+        "price" : "Rs.150",
+        "img" : "img/chicken.jpeg",
+        "desc" : "Boneless chicken is marinated ginger & garlic."
+    },
+    {
+        "id" : 3,
+        "name" : "French Fries",
+        "price" : "Rs.100",
+        "img" : "img/frech.jpeg",
+        "desc" : "Don't miss a day with some fries in your mouth!"
+    },
+    {
+        "id" : 4,
+        "name" : "Fried Rice",
+        "price" : "Rs.100",
+        "img" : "img/fried.jpeg",
+        "desc" : "This fried rice recipe is made with egg, veggies."
+    },
+    {
+        "id" : 5,
+        "name" : "Curry",
+        "price" : "Rs.50",
+        "img" : "img/curry.jpg",
+        "desc" : "Flavorful, Curry is a dish with a spicy sauce or dry flavouring."
+    },
+    {
+        "id" : 6,
+        "name" : "Masala Dosa",
+        "price" : "Rs.70",
+        "img" : "img/dosa.jpg",
+        "desc" : "Savoury dosa crepe stuffed with a spiced potato curry."
+    },
+    {
+        "id" : 7,
+        "name" : "Roti",
+        "price" : "Rs.40",
+        "img" : "img/roti.jpg",
+        "desc" : "Roti is a round flatbread originating from the Indian subcontinent."
+    },
+    {
+        "id" : 8,
+        "name" : "Hyderbadibiryani",
+        "price" : "Rs.80",
+        "img" : "img/hyderbadibiryani.jpg",
+        "desc" : "Aromatic rice dish made with basmati rice, meat and a blend of spices."
+    },
+    {
+        "id" : 9,
+        "name" : "Idli",
+        "price" : "Rs.50",
+        "img" : "img/idli.jpg",
+        "desc" : "Sri Lankan rice cake popular as a breakfast food."
+    },
+    {
+        "id" : 10,
+        "name" : "Butter masala",
+        "price" : "Rs.150",
+        "img" : "img/paneerbuttermasala.jpg",
+        "desc" : "It is a non-aged, non-melting soft cheese made by curdling milk."
+    },
+    {
+        "id" : 11,
+        "name" : "Paneer tikka",
+        "price" : "Rs.180",
+        "img" : "img/paneertikka.jpg",
+        "desc" : "dish made from chunks of paneer masala grilled in a tandoor."
+    },
+    {
+        "id" : 12,
+        "name" : "Corn Pizza",
+        "price" : "Rs.130",
+        "img" : "img/pizza.jpeg",
+        "desc" : "wheat-based dough topped with tomato, cheese, ingredients."
+    }
+
+]
